@@ -1,5 +1,3 @@
-# Welcome to the smefs-Indigo-Remastered wiki!
-
 ## Reporting bugs
 
 When reporting a bug, please include the following:

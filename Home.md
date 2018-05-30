@@ -1,0 +1,1 @@
+# Welcome to smef's indigo Remastered Wiki!

@@ -92,13 +92,13 @@
 + Removed more "meme" hitsounds (you can re add them)
 + Added Penguware hitsound
 + Removed previously commented hitsounds
-+ Added Glow (in testing)
++ **Added Glow (in testing)**
 + Changed Animation Clantag to be more editable and better looking
 + Removed debug mode as it never worked right
 + Commented stuff that doesn't work
 + Made Config selection look cleaner
 + Made "Untrusted Features" more secure.
 + Changed file format from .ini to .smef
-+ Make configs more cleaner to edit in Notepad
++ Made configs more cleaner to edit in Notepad
 + Removed unused files
-+ Other fixes
++ probs did some more but forgot!

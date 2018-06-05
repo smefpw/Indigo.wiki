@@ -1,5 +1,6 @@
 # In this page you can see every change we made to 4.X indigo.
 
+***
 ## 4.0
 + New menu (added)
 + Fixed punch crosshair (fixed punch and renamed to "Recoil Crosshair")
@@ -19,7 +20,7 @@
 - Knife SkinChanger (disabled due to crashed will fix in future update)
 - SV_Cheats spoof removed (SMAC, FaceIT, Cevo server-side bans reported)
 - Third Person removed (due to SV_Cheats)
-
+***
 ## 4.1
 + NightMode (added)
 + Sticker Changer (added but no sticker list)
@@ -31,7 +32,7 @@
 + FakeLag (added)
 + Menu (changed a bit)
 + Slide Walk (added)
-
+***
 ## 4.2
 + Menu (changed)
 + Aimbot (improved)
@@ -39,7 +40,7 @@
 + Inventory Changer (made by Haterul on forum) (also made a combo with all weapons id and rarity)
 + Profile Changer (made by Haterul on forum)
 + Gloves (new ones)
-
+***
 ## 4.3
 - Fake Lag (removed)
 + Custom Name Changer (added)
@@ -48,11 +49,11 @@
 + KnifeBot (fixed)
 + Inventory Unlocker (added) 
 - Radar (kept only INGAME radar)
-
+***
 ## 4.3.1
 + Config saving updated to C:/Indigo (fix for ManualMap injectors; should work received positive feedback but havent tested)
 + LegitAA Crash fix (confirmed not working!)
-
+***
 ## 4.3.1.1
 + Fixed combo box on Client.cpp (pull-request)
 + LegitAA Crash fix (pull-request)
@@ -61,7 +62,7 @@
 + Backtrack timebased (added)
 + Hit Logs (added)
 + Watermark checkbox
-
+***
 ## 4.4
 + Recoded Legit AA (should fix issues like crashing on death, grenades not working, etc.)
 + Fixed Protobuf includes
@@ -73,7 +74,7 @@
 + Other small changes
 + Reworked every changer (skin,inv etc)
 + Small fixes
-
+***
 ## 4.4.1
 + Fixed Time-based Backtrack (last time I swear!)
 + Cleaned up even more
@@ -82,12 +83,12 @@
 + Player Status (reloading , flashed , scoped , defusing ) (credits for choZen#1878)
 + Triggerbot (fixed) (credits for choZen#1878)
 + Small fixes
-
+***
 ## 4.4.2
 + Cleaned even more code up (removed some old unused hitsounds (commented out))
 + Renamed some shit
 + Added bameware hitsound
-
+***
 ## 4.4.3 ( CURRENT )
 + Removed more "meme" hitsounds (you can re add them)
 + Added Penguware hitsound
@@ -103,3 +104,4 @@
 + Removed unused files
 + Map Prediction
 + probs did some more but forgot!
+***

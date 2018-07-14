@@ -102,7 +102,7 @@
 + Made configs more cleaner to edit in Notepad
 - Removed unused files
 + Map Prediction
-
+***
 ## 4.5( LAST RELEASE )
 + Updated cheat to last game update
 + Fixed VMT hooking

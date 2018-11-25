@@ -89,7 +89,7 @@
 + Renamed some shit
 + Added bameware hitsound
 ***
-4.4.3 OLDER CONFIGS ARE BROKEN
+## 4.4.3 OLDER CONFIGS ARE BROKEN
 - Removed more "meme" hitsounds (you can re add them)
 + Added Penguware hitsound
 - Removed previously commented hitsounds
@@ -103,7 +103,10 @@
 - Removed unused files
 + Map Prediction
 ***
-## 4.5( LAST RELEASE )
+## 4.5 
 + Updated cheat to last game update
 + Fixed VMT hooking
+## 4.5.1 
++ Updated cheat to last game update
++ Added new knives/skins
 ***

@@ -107,6 +107,7 @@
 + Updated cheat to last game update
 + Fixed VMT hooking
 ## 4.5.1 
++ Updated cheat to panorama
 + Updated cheat to last game update
 + Added new knives/skins
 ***

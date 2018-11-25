@@ -110,4 +110,5 @@
 + Updated cheat to panorama
 + Updated cheat to last game update
 + Added new knives/skins
+- Removed map prediction (no longer needed)
 ***
